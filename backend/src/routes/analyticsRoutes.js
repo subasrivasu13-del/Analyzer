@@ -1,0 +1,10 @@
+const express = require('express');
+const anayticsController=require('../controllers/analyticsController');
+const router = express.Router();
+router.use(protect);
+router.get('/overview', anayticsController.getOverview);
+router.get('/visitors',analyticsController.getVisitorsAnalytics);
+router.get('/pageviews',analyticsController.getPageViewsAnalytics);
+router.get('/sessions',analyticsController.getSessionsAnalytics);
+router.get('/activeusers',analyticsController.getActiveUsersAnalytics);
+module.exports = router;
